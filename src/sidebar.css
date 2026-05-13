@@ -1,0 +1,48 @@
+/* sidebar.css */
+
+.sidebar {
+  flex: 0.2;
+}
+
+.sidebarRow {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.sidebarRow:hover {
+  background-color: lightgray;
+}
+
+.sidebarRow > .MuiSvgIcon-root {
+  color: #606060;
+  font-size: 24px;
+}
+
+.sidebarRow > h2 {
+  flex: 1;
+  margin-left: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.sidebar > hr {
+  height: 1px;
+  border: 0;
+  background-color: lightgray;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.sidebarRow.selected {
+  background-color: lightgray;
+}
+
+.sidebarRow.selected > .MuiSvgIcon-root {
+  color: red;
+}
+
+.sidebarRow.selected > h2 {
+  font-weight: bold;
+}

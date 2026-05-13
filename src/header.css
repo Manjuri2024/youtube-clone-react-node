@@ -1,0 +1,65 @@
+/* Header.css */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 100;
+}
+
+.header__left {
+  display: flex;
+  align-items: center;
+}
+
+.menuIcon {
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.header__logo {
+  height: 25px;
+  object-fit: contain;
+}
+
+.header__middle {
+  display: flex;
+  align-items: center;
+  width: 40%;
+}
+
+.header__middle input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid lightgray;
+  outline: none;
+}
+
+.header__middle button {
+  width: 60px;
+  height: 40px;
+  border: 1px solid lightgray;
+  background-color: #f8f8f8;
+  cursor: pointer;
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+}
+
+.header__right .material-icons {
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.header__avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+}
